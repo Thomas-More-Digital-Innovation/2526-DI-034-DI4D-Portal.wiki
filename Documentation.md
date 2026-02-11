@@ -46,5 +46,5 @@ At this moment you can do exactly the same as sharepoint user. In the future you
 # Documentation Partner
 ## Dashboard, Files, Tech Talks, News, Forms, Settings
 You can find this information in the documentation of the sharepoint user. It is exactly the same for you.
-[Go to documentation of sharepoint user](https://github.com/Thomas-More-Digital-Innovation/2526-DI-034-DI4D-Portal/wiki/Documentation/_edit#documentation-sharepoint-user)
+[Go to documentation of sharepoint user](https://github.com/Thomas-More-Digital-Innovation/2526-DI-034-DI4D-Portal/wiki/Documentation#documentation-sharepoint-user)
 
