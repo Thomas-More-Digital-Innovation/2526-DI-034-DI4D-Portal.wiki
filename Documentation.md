@@ -48,3 +48,6 @@ At this moment you can do exactly the same as sharepoint user. In the future you
 You can find this information in the documentation of the sharepoint user. It is exactly the same for you.
 [Go to documentation of sharepoint user](https://github.com/Thomas-More-Digital-Innovation/2526-DI-034-DI4D-Portal/wiki/Documentation#documentation-sharepoint-user)
 
+## Users
+You can manage all the users of your organisation. So your everybody who is connected to your partner. If you don't see any user, you need to ask the admin to give access to your partner.
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/b970c239-2af3-44bf-83de-15b0ca492924" />
