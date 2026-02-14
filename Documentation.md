@@ -51,3 +51,31 @@ You can find this information in the documentation of the sharepoint user. It is
 ## Users
 You can manage all the users of your organisation. So your everybody who is connected to your partner. If you don't see any user, you need to ask the admin to give access to your partner.
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/b970c239-2af3-44bf-83de-15b0ca492924" />
+
+***
+
+# Documentation Admin
+## Dashboard & Settings
+It is the same as the sharepoint user.
+
+## Tech Talks
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ed5fa392-dd34-43c2-b49c-26bbfeab261e" />
+You can see the tech talks like a sharepoint user, but you can also edit a create, edit and delete a tech talk. You can click on the plus button next to the searchbar to add a tech talk. You can click on the edit button on the specific tech talk you want to edit. You can click on the delete button of a specific tech talk, to delete the tech talk. You get the question if you're sure to delete the tech talk. After removing you can not put the tech talk back.
+
+## News
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/4ea3b0d2-8e37-4072-8cc3-9c8ff1ca7c51" />
+You can see the news item like a sharepoint user, but you can also edit a create, edit and delete a news item. You can click on the plus button next to the searchbar to add a news item. You can click on the edit button on the specific news item you want to edit. You can click on the delete button of a specific news item to delete the news item. You get the question if you're sure to delete the news item. After removing you can not put the news item back.
+
+## Forms
+
+**Coming soon 🔜 😄**
+
+## Exports
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/5e3ef9db-756f-447a-ac6a-89861314444e" />
+You can see some tables you can download from the DI4D portal. You can download the users and all learning goals. If you click on download you get a csv file with the data. You can put the csv in Excel or software like Power Bi.
+
+## Users
+It is the same as the partner can manage the users of his organisation, but you can see all the users of the hole DI4D portal.
+
+
+
