@@ -57,6 +57,7 @@ You can manage all the users of your organisation. So your everybody who is conn
 # Documentation Admin
 ## Dashboard & Settings
 It is the same as the sharepoint user.
+[Go to sharepoint user documentation](https://github.com/Thomas-More-Digital-Innovation/2526-DI-034-DI4D-Portal/wiki/Documentation#documentation-sharepoint-user)
 
 ## Tech Talks
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ed5fa392-dd34-43c2-b49c-26bbfeab261e" />
