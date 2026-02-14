@@ -77,6 +77,7 @@ You can see some tables you can download from the DI4D portal. You can download 
 
 ## Users
 It is the same as the partner can manage the users of his organisation, but you can see all the users of the hole DI4D portal.
+[Go to documentation of user in partner documentation](https://github.com/Thomas-More-Digital-Innovation/2526-DI-034-DI4D-Portal/wiki/Documentation#users)
 
 
 
