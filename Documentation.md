@@ -23,6 +23,7 @@ You can see all your files. You can upload files by clicking left on upload file
 
 <img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ae6b4826-a712-4571-b274-b1ba9e2fc84c" />
 
+
 You can share documents by clicking on the arrow. You can share with a group of persons. The groups are all admin users, all student users, all partner users and all sharepoint users. You can also add just a person by searching on name. You have two rights you can give. You can choose between view only and edit. If a group needs just view, but one person needs edit rights. You add view only to the group and to the specific user you give edit rights.
 
 <img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/341a6aad-edb1-432c-9571-acd12b0af098" />
