@@ -20,10 +20,15 @@ In the dashboard you can click on the button to view the documentation. You can 
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/60bdf67f-29fd-4a52-96ef-aff502a8387a" />
 You can see all your files. You can upload files by clicking left on upload files. You can create a folder by clicking left on create folder. Under the buttons you can see at wich path you're. So if you click on a folder, you will see root/<name of folder>. You can edit documents by clicking on the pencil on the document you want to edit. Some documents are not possible to edit online. You can delete files by cliking on the trash.
 
+
 <img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/ae6b4826-a712-4571-b274-b1ba9e2fc84c" />
+
+
 You can share documents by clicking on the arrow. You can share with a group of persons. The groups are all admin users, all student users, all partner users and all sharepoint users. You can also add just a person by searching on name. You have two rights you can give. You can choose between view only and edit. If a group needs just view, but one person needs edit rights. You add view only to the group and to the specific user you give edit rights.
 
+
 <img width="50%" height="auto" alt="image" src="https://github.com/user-attachments/assets/341a6aad-edb1-432c-9571-acd12b0af098" />
+
 
 You can see all the files that are share with you by clicking on the shared with me button. The owner of a file can you see in the table.
 
