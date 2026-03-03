@@ -37,8 +37,9 @@ You can see the public and private tech talks. If you're looking for a specific 
 You can see the public and private news articles. If you're looking for a specific news item you can use the searchbar. You can also use the filter to search from old to new or from new to old.
 
 ## Forms
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4fc4e4f-4477-4e43-9dd1-d417cc86d9ca" />
+Choose the form you want to fill in. Click on start to start filling in the form. After everything is filled in, you can submit the form. if there is a red start it is mandatory to fill in.
 
-**Coming soon 🔜 😄**
 
 ## Settings
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/fac8ea3d-b301-4b6c-b143-f0859c9e5e8b" />
