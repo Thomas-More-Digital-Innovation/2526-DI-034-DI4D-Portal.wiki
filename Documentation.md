@@ -38,7 +38,7 @@ You can see the public and private news articles. If you're looking for a specif
 
 ## Forms
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/f4fc4e4f-4477-4e43-9dd1-d417cc86d9ca" />
-Choose the form you want to fill in. Click on start to start filling in the form. After everything is filled in, you can submit the form. if there is a red start it is mandatory to fill in.
+Choose the form you want to fill in. Click on start to start filling in the form. After everything is filled in, you can submit the form. if there is a red start it is mandatory to fill in. 
 
 
 ## Settings
@@ -77,8 +77,11 @@ You can see the tech talks like a sharepoint user, but you can also edit a creat
 You can see the news item like a sharepoint user, but you can also edit a create, edit and delete a news item. You can click on the plus button next to the searchbar to add a news item. You can click on the edit button on the specific news item you want to edit. You can click on the delete button of a specific news item to delete the news item. You get the question if you're sure to delete the news item. After removing you can not put the news item back.
 
 ## Forms
+<img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/e2a6a5a2-35eb-468d-b9c2-9d8faaf336a2" />
+You can delete a form, edit a form en create a form. It is also possible to fill in the form as an admin. If the form was registered as a studentregistration form, then you can only see the results of the form in student registrations. If it is a normal form, you can just see the results of the form.
 
-**Coming soon 🔜 😄**
+If you're creating or editing a form, you can add a question. A question has a title, option to make it mandatory, extra information to fill in. You also have to choose the type of form. Depending on the form type you have to fill in other data.
+
 
 ## Exports
 <img width="100%" height="auto" alt="image" src="https://github.com/user-attachments/assets/5e3ef9db-756f-447a-ac6a-89861314444e" />
